@@ -1,0 +1,8 @@
+{
+  "name": "Ghép Ảnh & MP3 Thành Video YouTube",
+  "description": "Công cụ ghép ảnh tĩnh và tệp âm thanh MP3/WAV/M4A thành video chuẩn YouTube (16:9, 9:16, 1:1, 4:5) trực tiếp trên trình duyệt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
